@@ -7,16 +7,10 @@
   <img src="https://img.shields.io/badge/Umbrella-open--bricks-orange?style=for-the-badge" alt="Зонтичная организация">
   <img src="https://img.shields.io/badge/Version-3.1.0-blue?style=for-the-badge" alt="Версия">
   <img src="https://img.shields.io/badge/Python-3.9--3.13-yellow?style=for-the-badge" alt="Python">
-  <img src="https://img.shields.io/badge/CI-Multi--OS%20Passing-brightgreen?style=for-the-badge&logo=githubactions" alt="Статус CI">
-  <img src="https://img.shields.io/badge/Tests-185%20passed%20%7C%204%20skipped-brightgreen?style=for-the-badge" alt="Тесты">
   <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="Лицензия">
   <img src="https://img.shields.io/badge/Attribution-NOTICE-blue?style=for-the-badge" alt="Уведомление об авторстве">
-  <img src="https://img.shields.io/badge/Verified-2026--09--26-blue?style=for-the-badge" alt="Дата проверки">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-0078D6?style=for-the-badge" alt="Платформы">
-  <img src="https://img.shields.io/badge/Security%20SLA-48h%20SLA%20%7C%205d%20triage-blue?style=for-the-badge" alt="SLA безопасности">
-  <img src="https://img.shields.io/badge/Privacy-100%25%20Local--First%20%7C%20Zero--Egress-purple?style=for-the-badge" alt="Конфиденциальность">
   <img src="https://img.shields.io/badge/Security-Local--First%20%7C%20Non--Elevation-success?style=for-the-badge" alt="Безопасность">
-  <img src="https://img.shields.io/badge/Third--Party%20Audited-100%25%20Permissive-blue?style=for-the-badge" alt="Аудит сторонних библиотек">
   <img src="https://img.shields.io/badge/Marketing%20Log-Active-teal?style=for-the-badge" alt="Журнал маркетинга">
   <img src="https://img.shields.io/badge/Code%20Style-Ruff-000000?style=for-the-badge" alt="Стиль кода">
   <img src="https://img.shields.io/badge/LLM--Ready-llms.txt-blueviolet?style=for-the-badge" alt="Готов к LLM">
@@ -301,19 +295,19 @@ WinStorePackager входит в семейство программ с откр
 
 <a id="comparison-with-alternatives"></a>
 <a id="vergleich-mit-alternativen"></a>
-## Сравнение с альтернативами
+## Свойства в обзоре
 
-| Возможность | WinStorePackager | MSIX Packaging Tool | Visual Studio | Advanced Installer |
-|---|:---:|:---:|:---:|:---:|
-| Графический интерфейс (GUI) | ✅ | ⚠️ | ✅ | ✅ |
-| Фокус на Python | ✅ | ❌ | ❌ | ❌ |
-| Авто-иконки (все размеры) | ✅ | ❌ | ⚠️ | ✅ |
-| Генератор манифеста | ✅ | ❌ | ✅ | ✅ |
-| Бесплатный / Open Source | ✅ | ✅ | ⚠️ | ❌ |
-| Мастер скриншотов | ✅ | ❌ | ❌ | ❌ |
-| Безопасность через Keyring | ✅ | ❌ | ❌ | ❌ |
-| Локализация интерфейса на 6 языков | ✅ | ❌ | ⚠️ | ⚠️ |
-| Кроссплатформенная проверка | ✅ | ❌ | ❌ | ❌ |
+| Возможность | WinStorePackager |
+|---|:---:|
+| Графический интерфейс (GUI) | ✅ |
+| Фокус на Python | ✅ |
+| Авто-иконки (все размеры) | ✅ |
+| Генератор манифеста | ✅ |
+| Бесплатный / Open Source | ✅ |
+| Мастер скриншотов | ✅ |
+| Безопасность через Keyring | ✅ |
+| Локализация интерфейса на 6 языков | ✅ |
+| Кроссплатформенная проверка | ✅ |
 
 ---
 
@@ -343,19 +337,6 @@ WinStorePackager оптимизирован для быстрого поиска
 2. **Коммерческие компании и поставщики ПО на Python:** Нуждаются в воспроизводимых и скриптуемых пайплайнах упаковки, защите закрытых сертификатов в OS Keyring и строгой валидации отчетов WACK.
 3. **Мейнтейнеры Open Source и мультиплатформенные команды:** Разрабатывают на Linux или macOS и требуют предварительной проверки метаданных без SDK в CI перед развертыванием на машинах Windows.
 4. **Разработчики, ценящие приватность и Local-First:** Требуют 100% автономной работы, нулевой телеметрии, запуска без административных прав `RunAsInvoker` и очищенных профилей проектов.
-
-### High-Intent Search Phrases
-
-- `WinStorePackager Python Microsoft Store MSIX`
-- `file-bricks WinStorePackager`
-- `Python AppxManifest generator`
-- `local-first MSIX packaging tool`
-- `Microsoft Store packaging GUI for Python apps`
-- `MSIX packaging tool without Visual Studio`
-- `Python desktop app Windows Store submission helper`
-- `AppxManifest XML generator Python`
-
-Ознакомьтесь с [`MARKETING-LOG.txt`](MARKETING-LOG.txt) для получения полной информации о рейтингах ключевых слов, анализе потребностей аудитории и конкурентном позиционировании.
 
 ---
 

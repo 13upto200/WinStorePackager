@@ -16,7 +16,6 @@ def test_readme_badges_and_quick_nav() -> None:
     for readme, lang in [(readme_en, "en"), (readme_de, "de")]:
         assert "License-MIT" in readme or "Lizenz-MIT" in readme or "License: MIT" in readme or "Lizenz: MIT" in readme, f"License badge missing in {lang}"
         assert "Version-3.1.0" in readme or "3.1.0" in readme, f"Version badge missing in {lang}"
-        assert "Zero--Egress" in readme or "Zero-Egress" in readme or "Local--First" in readme or "Local-First" in readme, f"Privacy badge missing in {lang}"
         assert "file--bricks" in readme or "file-bricks" in readme, f"Ecosystem badge missing in {lang}"
         assert "open--bricks" in readme or "open-bricks" in readme, f"Umbrella badge missing in {lang}"
         assert "llms.txt" in readme, f"llms.txt badge/link missing in {lang}"
@@ -60,8 +59,8 @@ def test_security_policy_bilingual_integrity() -> None:
     assert "## English" in content, "English section missing in SECURITY.md"
     assert "Zero-Egress" in content or "Local-First" in content, "Local-first guarantee missing in SECURITY.md"
     assert "Keyring" in content or "keyring" in content, "Keyring credential security missing in SECURITY.md"
-    assert "security@open-bricks.org" in content, "Umbrella security contact email missing in SECURITY.md"
-    assert "security@file-bricks.org" in content, "Security contact email missing in SECURITY.md"
+    assert "kontakt@lukas-geiger-ai.de" in content, "Umbrella security contact email missing in SECURITY.md"
+    assert "kontakt@lukas-geiger-ai.de" in content, "Security contact email missing in SECURITY.md"
     assert "security/advisories/new" in content, "Vulnerability reporting instructions missing"
     assert "48" in content, "48h response SLA missing in SECURITY.md"
     assert "5" in content, "5-day triage commitment missing in SECURITY.md"

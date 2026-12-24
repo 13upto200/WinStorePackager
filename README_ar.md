@@ -7,16 +7,10 @@
   <img src="https://img.shields.io/badge/Umbrella-open--bricks-orange?style=for-the-badge" alt="المنظمة المظلية">
   <img src="https://img.shields.io/badge/Version-3.1.0-blue?style=for-the-badge" alt="الإصدار">
   <img src="https://img.shields.io/badge/Python-3.9--3.13-yellow?style=for-the-badge" alt="بايثون">
-  <img src="https://img.shields.io/badge/CI-Multi--OS%20Passing-brightgreen?style=for-the-badge&logo=githubactions" alt="حالة البناء المستمر">
-  <img src="https://img.shields.io/badge/Tests-185%20passed%20%7C%204%20skipped-brightgreen?style=for-the-badge" alt="الاختبارات">
   <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="الترخيص">
   <img src="https://img.shields.io/badge/Attribution-NOTICE-blue?style=for-the-badge" alt="إشعار النسبة">
-  <img src="https://img.shields.io/badge/Verified-2026--09--26-blue?style=for-the-badge" alt="تاريخ التحقق">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-0078D6?style=for-the-badge" alt="الأنظمة المدعومة">
-  <img src="https://img.shields.io/badge/Security%20SLA-48h%20SLA%20%7C%205d%20triage-blue?style=for-the-badge" alt="اتفاقية الأمان">
-  <img src="https://img.shields.io/badge/Privacy-100%25%20Local--First%20%7C%20Zero--Egress-purple?style=for-the-badge" alt="الخصوصية">
   <img src="https://img.shields.io/badge/Security-Local--First%20%7C%20Non--Elevation-success?style=for-the-badge" alt="الأمان">
-  <img src="https://img.shields.io/badge/Third--Party%20Audited-100%25%20Permissive-blue?style=for-the-badge" alt="تدقيق الطرف الثالث">
   <img src="https://img.shields.io/badge/Marketing%20Log-Active-teal?style=for-the-badge" alt="سجل التسويق">
   <img src="https://img.shields.io/badge/Code%20Style-Ruff-000000?style=for-the-badge" alt="أسلوب الشفرة">
   <img src="https://img.shields.io/badge/LLM--Ready-llms.txt-blueviolet?style=for-the-badge" alt="جاهز لنماذج اللغة">
@@ -301,19 +295,19 @@ python unix_preflight.py --project-root . --profile-path ./winstorepackager-proj
 
 <a id="comparison-with-alternatives"></a>
 <a id="vergleich-mit-alternativen"></a>
-## المقارنة مع البدائل
+## الخصائص في لمحة
 
-| الميزة | WinStorePackager | MSIX Packaging Tool | Visual Studio | Advanced Installer |
-|---|:---:|:---:|:---:|:---:|
-| واجهة مستخدم رسومية (GUI) | ✅ | ⚠️ | ✅ | ✅ |
-| تركيز وتخصيص لبايثون | ✅ | ❌ | ❌ | ❌ |
-| توليد الأيقونات آلياً (جميع المقاسات) | ✅ | ❌ | ⚠️ | ✅ |
-| مولد بيان التطبيق (Manifest) | ✅ | ❌ | ✅ | ✅ |
-| مجاني / مفتوح المصدر بالكامل | ✅ | ✅ | ⚠️ | ❌ |
-| مساعد التقاط لقطات الشاشة | ✅ | ❌ | ❌ | ❌ |
-| حماية أمنية عبر Keyring | ✅ | ❌ | ❌ | ❌ |
-| واجهة محلية بـ 6 لغات (GUI) | ✅ | ❌ | ⚠️ | ⚠️ |
-| فحص تمهيدي عابر للمنصات | ✅ | ❌ | ❌ | ❌ |
+| الميزة | WinStorePackager |
+|---|:---:|
+| واجهة مستخدم رسومية (GUI) | ✅ |
+| تركيز وتخصيص لبايثون | ✅ |
+| توليد الأيقونات آلياً (جميع المقاسات) | ✅ |
+| مولد بيان التطبيق (Manifest) | ✅ |
+| مجاني / مفتوح المصدر بالكامل | ✅ |
+| مساعد التقاط لقطات الشاشة | ✅ |
+| حماية أمنية عبر Keyring | ✅ |
+| واجهة محلية بـ 6 لغات (GUI) | ✅ |
+| فحص تمهيدي عابر للمنصات | ✅ |
 
 ---
 
@@ -343,19 +337,6 @@ python unix_preflight.py --project-root . --profile-path ./winstorepackager-proj
 2. **الشركات وبائعو البرمجيات التجاريون (ISV):** يطلبون مسارات تحزيم موثوقة وقابلة للأتمتة مع حماية قصوى لشهادات التوقيع في OS Keyring والتحقق الصارم من تقارير WACK.
 3. **مشرفو المشاريع مفتوحة المصدر والفرق متعددة الأنظمة:** يطورون أساساً على Linux أو macOS ويحتاجون لفحص مسبق دون SDK في خطوط CI قبل الانتقال لأجهزة Windows.
 4. **المطورون الحريصون على الخصوصية والعمل المحلي:** يشترطون تحزيماً محلياً 100% بدون أي تتبع أو إرسال بيانات، وتشغيلاً آمناً بدون صلاحيات إدارية `RunAsInvoker` ومشاركة آمنة لملفات المشاريع.
-
-### High-Intent Search Phrases
-
-- `WinStorePackager Python Microsoft Store MSIX`
-- `file-bricks WinStorePackager`
-- `Python AppxManifest generator`
-- `local-first MSIX packaging tool`
-- `Microsoft Store packaging GUI for Python apps`
-- `MSIX packaging tool without Visual Studio`
-- `Python desktop app Windows Store submission helper`
-- `AppxManifest XML generator Python`
-
-راجع [`MARKETING-LOG.txt`](MARKETING-LOG.txt) للاطلاع على سجل تصنيف الكلمات المفتاحية وتحليلات احتياجات الجمهور والتموضع التنافسي.
 
 ---
 

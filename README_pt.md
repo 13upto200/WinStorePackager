@@ -7,16 +7,10 @@
   <img src="https://img.shields.io/badge/Umbrella-open--bricks-orange?style=for-the-badge" alt="Organização guarda-chuva">
   <img src="https://img.shields.io/badge/Version-3.1.0-blue?style=for-the-badge" alt="Versão">
   <img src="https://img.shields.io/badge/Python-3.9--3.13-yellow?style=for-the-badge" alt="Python">
-  <img src="https://img.shields.io/badge/CI-Multi--OS%20Passing-brightgreen?style=for-the-badge&logo=githubactions" alt="Status de CI">
-  <img src="https://img.shields.io/badge/Tests-185%20passed%20%7C%204%20skipped-brightgreen?style=for-the-badge" alt="Testes">
   <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="Licença">
   <img src="https://img.shields.io/badge/Attribution-NOTICE-blue?style=for-the-badge" alt="Aviso de atribuição">
-  <img src="https://img.shields.io/badge/Verified-2026--09--26-blue?style=for-the-badge" alt="Data de verificação">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-0078D6?style=for-the-badge" alt="Plataformas">
-  <img src="https://img.shields.io/badge/Security%20SLA-48h%20SLA%20%7C%205d%20triage-blue?style=for-the-badge" alt="SLA de segurança">
-  <img src="https://img.shields.io/badge/Privacy-100%25%20Local--First%20%7C%20Zero--Egress-purple?style=for-the-badge" alt="Privacidade">
   <img src="https://img.shields.io/badge/Security-Local--First%20%7C%20Non--Elevation-success?style=for-the-badge" alt="Segurança">
-  <img src="https://img.shields.io/badge/Third--Party%20Audited-100%25%20Permissive-blue?style=for-the-badge" alt="Auditado por terceiros">
   <img src="https://img.shields.io/badge/Marketing%20Log-Active-teal?style=for-the-badge" alt="Registro de marketing">
   <img src="https://img.shields.io/badge/Code%20Style-Ruff-000000?style=for-the-badge" alt="Estilo de código">
   <img src="https://img.shields.io/badge/LLM--Ready-llms.txt-blueviolet?style=for-the-badge" alt="Pronto para LLM">
@@ -301,19 +295,19 @@ O WinStorePackager faz parte da família de softwares de código aberto **file-b
 
 <a id="comparison-with-alternatives"></a>
 <a id="vergleich-mit-alternativen"></a>
-## Comparação com Alternativas
+## Características em resumo
 
-| Recurso | WinStorePackager | MSIX Packaging Tool | Visual Studio | Advanced Installer |
-|---|:---:|:---:|:---:|:---:|
-| Interface Gráfica (GUI) | ✅ | ⚠️ | ✅ | ✅ |
-| Foco em Python | ✅ | ❌ | ❌ | ❌ |
-| Ícones Automáticos (Todos os Tamanhos) | ✅ | ❌ | ⚠️ | ✅ |
-| Gerador de Manifesto | ✅ | ❌ | ✅ | ✅ |
-| Gratuito / Código Aberto | ✅ | ✅ | ⚠️ | ❌ |
-| Assistente de Captura de Tela | ✅ | ❌ | ❌ | ❌ |
-| Segurança com Keyring | ✅ | ❌ | ❌ | ❌ |
-| Localização em 6 Idiomas (GUI) | ✅ | ❌ | ⚠️ | ⚠️ |
-| Pré-validação Multiplataforma | ✅ | ❌ | ❌ | ❌ |
+| Recurso | WinStorePackager |
+|---|:---:|
+| Interface Gráfica (GUI) | ✅ |
+| Foco em Python | ✅ |
+| Ícones Automáticos (Todos os Tamanhos) | ✅ |
+| Gerador de Manifesto | ✅ |
+| Gratuito / Código Aberto | ✅ |
+| Assistente de Captura de Tela | ✅ |
+| Segurança com Keyring | ✅ |
+| Localização em 6 Idiomas (GUI) | ✅ |
+| Pré-validação Multiplataforma | ✅ |
 
 ---
 
@@ -343,19 +337,6 @@ O WinStorePackager é otimizado para facilidade de descoberta e direcionado a qu
 2. **Empresas e ISVs Python Comerciais:** Exigem pipelines de empacotamento reproduzíveis e automatizáveis, proteção estrita de credenciais no OS Keyring para certificados proprietários e validação WACK fail-closed.
 3. **Mantenedores de Código Aberto e Equipes Multi-OS:** Desenvolvem principalmente no Linux ou macOS e demandam validação sem SDK em fluxos de CI antes de tocar em máquinas Windows.
 4. **Desenvolvedores Focados em Privacidade e Local-First:** Exigem empacotamento 100% offline, zero telemetria, execução sem elevação de privilégios `RunAsInvoker` e perfis de projeto redigidos.
-
-### High-Intent Search Phrases
-
-- `WinStorePackager Python Microsoft Store MSIX`
-- `file-bricks WinStorePackager`
-- `Python AppxManifest generator`
-- `local-first MSIX packaging tool`
-- `Microsoft Store packaging GUI for Python apps`
-- `MSIX packaging tool without Visual Studio`
-- `Python desktop app Windows Store submission helper`
-- `AppxManifest XML generator Python`
-
-Consulte [`MARKETING-LOG.txt`](MARKETING-LOG.txt) para classificações completas de palavras-chave, análise de necessidades das personas e dados de posicionamento competitivo.
 
 ---
 

@@ -38,7 +38,7 @@ def test_dependency_vulnerability_floors() -> None:
     assert "[project.optional-dependencies]" in pyproject_text, "pyproject.toml must define optional-dependencies"
     assert "pytest>=9.1.1" in pyproject_text, "pyproject.toml dev dependencies must require pytest>=9.1.1"
     assert "ruff>=0.9.0" in pyproject_text, "pyproject.toml dev dependencies must require ruff>=0.9.0"
-    assert "support@lukasgeiger.com" in pyproject_text, "pyproject.toml must specify official support email"
+    assert "kontakt@lukas-geiger-ai.de" in pyproject_text, "pyproject.toml must specify official support email"
 
 
 def test_third_party_licenses_complete_and_accurate() -> None:
@@ -186,9 +186,7 @@ def test_security_policy_sla_and_contacts() -> None:
     assert sec_file.is_file(), "SECURITY.md must exist"
     content = sec_file.read_text(encoding="utf-8")
 
-    assert "security@file-bricks.org" in content
-    assert "security@open-bricks.org" in content
-    assert "support@lukasgeiger.com" in content
+    assert "kontakt@lukas-geiger-ai.de" in content
     assert "48" in content, "48h initial acknowledgment SLA missing"
     assert "5" in content, "5-day triage commitment missing"
     assert "Local-First" in content or "local-first" in content
