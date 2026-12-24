@@ -7,7 +7,7 @@
 Bei Fragen, Fehlermeldungen oder Funktionswünschen stehen folgende Support-Kanäle zur Verfügung:
 
 - **GitHub Issues** (bevorzugt für Bug-Reports und Feature-Requests): https://github.com/file-bricks/WinStorePackager/issues
-- **E-Mail**: lukasgeiger@googlemail.com
+- **E-Mail**: kontakt@lukas-geiger-ai.de
 
 ### Häufig gestellte Fragen (FAQ)
 
@@ -39,7 +39,7 @@ Details zu Neuerungen und Fehlerbehebungen finden Sie in der Datei `CHANGELOG.md
 For questions, bug reports, or feature requests, the following channels are available:
 
 - **GitHub Issues** (preferred for bug reports and enhancements): https://github.com/file-bricks/WinStorePackager/issues
-- **Email**: lukasgeiger@googlemail.com
+- **Email**: kontakt@lukas-geiger-ai.de
 
 ### Frequently Asked Questions (FAQ)
 

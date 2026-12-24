@@ -7,16 +7,10 @@
   <img src="https://img.shields.io/badge/Umbrella-open--bricks-orange?style=for-the-badge" alt="傘組織">
   <img src="https://img.shields.io/badge/Version-3.1.0-blue?style=for-the-badge" alt="バージョン">
   <img src="https://img.shields.io/badge/Python-3.9--3.13-yellow?style=for-the-badge" alt="Python">
-  <img src="https://img.shields.io/badge/CI-Multi--OS%20Passing-brightgreen?style=for-the-badge&logo=githubactions" alt="CI ステータス">
-  <img src="https://img.shields.io/badge/Tests-185%20passed%20%7C%204%20skipped-brightgreen?style=for-the-badge" alt="テスト">
   <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="ライセンス">
   <img src="https://img.shields.io/badge/Attribution-NOTICE-blue?style=for-the-badge" alt="帰属通知">
-  <img src="https://img.shields.io/badge/Verified-2026--09--26-blue?style=for-the-badge" alt="検証日">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-0078D6?style=for-the-badge" alt="プラットフォーム">
-  <img src="https://img.shields.io/badge/Security%20SLA-48h%20SLA%20%7C%205d%20triage-blue?style=for-the-badge" alt="セキュリティ SLA">
-  <img src="https://img.shields.io/badge/Privacy-100%25%20Local--First%20%7C%20Zero--Egress-purple?style=for-the-badge" alt="プライバシー">
   <img src="https://img.shields.io/badge/Security-Local--First%20%7C%20Non--Elevation-success?style=for-the-badge" alt="セキュリティ">
-  <img src="https://img.shields.io/badge/Third--Party%20Audited-100%25%20Permissive-blue?style=for-the-badge" alt="サードパーティ監査">
   <img src="https://img.shields.io/badge/Marketing%20Log-Active-teal?style=for-the-badge" alt="マーケティングログ">
   <img src="https://img.shields.io/badge/Code%20Style-Ruff-000000?style=for-the-badge" alt="コードスタイル">
   <img src="https://img.shields.io/badge/LLM--Ready-llms.txt-blueviolet?style=for-the-badge" alt="LLM レディ">
@@ -181,7 +175,7 @@ WinStorePackager は、開発、パッケージング、実行の全体にわた
 | **INV-STATE-07** | **ホストローカルな状態分離とアトミック書き込み** | 設定とローテーションログは Git 外部の `%LOCALAPPDATA%` に保存され、アトミック置換（`os.replace`）によりファイル破損を防ぎます。 |
 | **INV-WACK-08** | **フェイルクローズな WACK 認定評価** | Windows App Certification Kit レポートを決定論的に解析し、エラーやクラッシュ（`FAIL`, `FAILED`, `ERROR`, `CRASH`）が検出された場合は直ちに拒否します。 |
 | **INV-I18N-09** | **ユニバーサルな 6 言語 GUI ローカライゼーション** | 動的言語切り替えを備えた Tier 2 多言語 GUI（独、英、西、中、日、露）を完全サポートします。 |
-| **INV-SLA-10** | **脆弱性下限と 48 時間セキュリティ SLA** | 依存関係の最低バージョンを強制（Pillow>=12.3.0, keyring>=25.0.0, pytest>=9.1.1）、48 時間以内の初回セキュリティ対応および 5 日以内のトリアージを約束します。 |
+| **INV-SLA-10** | **脆弱性下限と 48 時間セキュリティ SLA** | 依存関係の最低バージョンを強制（Pillow>=12.3.0, keyring>=25.0.0, pytest>=9.1.1）、48 時間以内の初回セキュリティ対応および 5 日以内のトリアージを目標とします。 |
 
 ---
 
@@ -301,19 +295,19 @@ WinStorePackager は、**file-bricks** および **open-bricks** オープンソ
 
 <a id="comparison-with-alternatives"></a>
 <a id="vergleich-mit-alternativen"></a>
-## 他の選択肢との比較
+## 特徴の一覧
 
-| 機能 | WinStorePackager | MSIX Packaging Tool | Visual Studio | Advanced Installer |
-|---|:---:|:---:|:---:|:---:|
-| GUI | ✅ | ⚠️ | ✅ | ✅ |
-| Python 特化 | ✅ | ❌ | ❌ | ❌ |
-| アイコン自動生成（全サイズ） | ✅ | ❌ | ⚠️ | ✅ |
-| マニフェストジェネレーター | ✅ | ❌ | ✅ | ✅ |
-| 無料 / オープンソース | ✅ | ✅ | ⚠️ | ❌ |
-| スクリーンショットアシスタント | ✅ | ❌ | ❌ | ❌ |
-| Keyring セキュリティ | ✅ | ❌ | ❌ | ❌ |
-| 6 言語ローカライズ (GUI) | ✅ | ❌ | ⚠️ | ⚠️ |
-| クロスプラットフォーム検証 | ✅ | ❌ | ❌ | ❌ |
+| 機能 | WinStorePackager |
+|---|:---:|
+| GUI | ✅ |
+| Python 特化 | ✅ |
+| アイコン自動生成（全サイズ） | ✅ |
+| マニフェストジェネレーター | ✅ |
+| 無料 / オープンソース | ✅ |
+| スクリーンショットアシスタント | ✅ |
+| Keyring セキュリティ | ✅ |
+| 6 言語ローカライズ (GUI) | ✅ |
+| クロスプラットフォーム検証 | ✅ |
 
 ---
 
@@ -343,19 +337,6 @@ WinStorePackager は発見性が最適化されており、主に 4 つの開発
 2. **商用企業および Python ISV**: 再現可能でスクリプト化可能なパッケージングパイプライン、独自証明書の厳格な OS Keyring 保護、および確実な WACK 合否判定を必要とする企業。
 3. **オープンソースメンテナー & マルチ OS チーム**: 主に Linux または macOS 上で開発し、Windows マシンに移行する前に CI ワークフローで SDK 不要の検証を行いたいチーム。
 4. **プライバシー重視のローカルファースト開発者**: 100% オフラインでのパッケージング、テレメトリの完全排除、管理者権限を要求しない `RunAsInvoker` 実行、および機密除外されたプロジェクトプロファイルを必要とする開発者。
-
-### High-Intent Search Phrases
-
-- `WinStorePackager Python Microsoft Store MSIX`
-- `file-bricks WinStorePackager`
-- `Python AppxManifest generator`
-- `local-first MSIX packaging tool`
-- `Microsoft Store packaging GUI for Python apps`
-- `MSIX packaging tool without Visual Studio`
-- `Python desktop app Windows Store submission helper`
-- `AppxManifest XML generator Python`
-
-詳細なキーワードランキング、ペルソナ課題分析、競合ポジショニングについては、[`MARKETING-LOG.txt`](MARKETING-LOG.txt) をご参照ください。
 
 ---
 

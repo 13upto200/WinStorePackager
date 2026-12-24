@@ -7,16 +7,10 @@
   <img src="https://img.shields.io/badge/Umbrella-open--bricks-orange?style=for-the-badge" alt="伞护组织">
   <img src="https://img.shields.io/badge/Version-3.1.0-blue?style=for-the-badge" alt="版本">
   <img src="https://img.shields.io/badge/Python-3.9--3.13-yellow?style=for-the-badge" alt="Python">
-  <img src="https://img.shields.io/badge/CI-Multi--OS%20Passing-brightgreen?style=for-the-badge&logo=githubactions" alt="CI 状态">
-  <img src="https://img.shields.io/badge/Tests-185%20passed%20%7C%204%20skipped-brightgreen?style=for-the-badge" alt="测试">
   <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="许可证">
   <img src="https://img.shields.io/badge/Attribution-NOTICE-blue?style=for-the-badge" alt="归属通知">
-  <img src="https://img.shields.io/badge/Verified-2026--09--26-blue?style=for-the-badge" alt="验证日期">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-0078D6?style=for-the-badge" alt="平台">
-  <img src="https://img.shields.io/badge/Security%20SLA-48h%20SLA%20%7C%205d%20triage-blue?style=for-the-badge" alt="安全 SLA">
-  <img src="https://img.shields.io/badge/Privacy-100%25%20Local--First%20%7C%20Zero--Egress-purple?style=for-the-badge" alt="隐私">
   <img src="https://img.shields.io/badge/Security-Local--First%20%7C%20Non--Elevation-success?style=for-the-badge" alt="安全性">
-  <img src="https://img.shields.io/badge/Third--Party%20Audited-100%25%20Permissive-blue?style=for-the-badge" alt="第三方审计">
   <img src="https://img.shields.io/badge/Marketing%20Log-Active-teal?style=for-the-badge" alt="营销日志">
   <img src="https://img.shields.io/badge/Code%20Style-Ruff-000000?style=for-the-badge" alt="代码规范">
   <img src="https://img.shields.io/badge/LLM--Ready-llms.txt-blueviolet?style=for-the-badge" alt="LLM 就绪">
@@ -181,7 +175,7 @@ WinStorePackager 在开发、打包及执行全生命周期中严格遵守 10 �
 | **INV-STATE-07** | **主机本地状态隔离与原子写入** | 用户设置和日志存放在 `%LOCALAPPDATA%`（Git 仓库外），采用原子文件替换（`os.replace`）机制写入，杜绝文件损坏。 |
 | **INV-WACK-08** | **故障关闭 (Fail-Closed) 的 WACK 评估** | 对 Windows 应用认证工具包测试报告进行确定性解析，一旦检测到错误或崩溃（`FAIL`、`FAILED`、`ERROR`、`CRASH`）立即强行阻断。 |
 | **INV-I18N-09** | **通用 6 语言图形界面本地化** | 完整的 Tier 2 桌面界面多语言支持（德、英、西、中、日、俄），支持热切换且字符显示纯正。 |
-| **INV-SLA-10** | **依赖漏洞底线与 48 小时安全 SLA** | 强制执行最低依赖版本（Pillow>=12.3.0, keyring>=25.0.0, pytest>=9.1.1），承诺 48 小时内对安全问题作出首次响应，5 天内完成分流。 |
+| **INV-SLA-10** | **依赖漏洞底线与 48 小时安全 SLA** | 强制执行最低依赖版本（Pillow>=12.3.0, keyring>=25.0.0, pytest>=9.1.1），力争 48 小时内对安全问题作出首次响应，5 天内完成分流。 |
 
 ---
 
@@ -301,19 +295,19 @@ WinStorePackager 隶属于 **file-bricks** 与 **open-bricks** 开源软件家�
 
 <a id="comparison-with-alternatives"></a>
 <a id="vergleich-mit-alternativen"></a>
-## 方案对比
+## 特性一览
 
-| 功能特性 | WinStorePackager | MSIX Packaging Tool | Visual Studio | Advanced Installer |
-|---|:---:|:---:|:---:|:---:|
-| 独立图形界面 (GUI) | ✅ | ⚠️ | ✅ | ✅ |
-| 针对 Python 深度优化 | ✅ | ❌ | ❌ | ❌ |
-| 自动生成全规格多尺寸图标 | ✅ | ❌ | ⚠️ | ✅ |
-| AppxManifest 自动生成与校验 | ✅ | ❌ | ✅ | ✅ |
-| 完全免费 / 开放源代码 | ✅ | ✅ | ⚠️ | ❌ |
-| 屏幕截图自动采集助手 | ✅ | ❌ | ❌ | ❌ |
-| Keyring 密码安全集成 | ✅ | ❌ | ❌ | ❌ |
-| 6 种语言界面支持 (GUI) | ✅ | ❌ | ⚠️ | ⚠️ |
-| 免 SDK 跨平台预检能力 | ✅ | ❌ | ❌ | ❌ |
+| 功能特性 | WinStorePackager |
+|---|:---:|
+| 独立图形界面 (GUI) | ✅ |
+| 针对 Python 深度优化 | ✅ |
+| 自动生成全规格多尺寸图标 | ✅ |
+| AppxManifest 自动生成与校验 | ✅ |
+| 完全免费 / 开放源代码 | ✅ |
+| 屏幕截图自动采集助手 | ✅ |
+| Keyring 密码安全集成 | ✅ |
+| 6 种语言界面支持 (GUI) | ✅ |
+| 免 SDK 跨平台预检能力 | ✅ |
 
 ---
 
@@ -343,19 +337,6 @@ WinStorePackager 经过深度搜索引擎发现优化，核心聚焦服务以下
 2. **商业软件企业与 Python 独立软件供应商 (ISV)**：需要高度可复现、可自动化调用的打包流水线，利用操作系统级 Keyring 严密保护专有代码签名证书，并实现严格的 WACK 认证结果核验。
 3. **开源项目维护者与跨平台开发团队**：日常主要在 Linux 或 macOS 上开发，希望在将安装包部署至 Windows 构建机前，通过持续集成流水线自动完成免 SDK 的元数据预检。
 4. **注重隐私与本地优先原则的开发者**：要求 100% 离线打包环境、无遥测上报，以 `RunAsInvoker` 无提权安全模式运行，并能够便捷分享已脱敏的项目配置。
-
-### High-Intent Search Phrases
-
-- `WinStorePackager Python Microsoft Store MSIX`
-- `file-bricks WinStorePackager`
-- `Python AppxManifest generator`
-- `local-first MSIX packaging tool`
-- `Microsoft Store packaging GUI for Python apps`
-- `MSIX packaging tool without Visual Studio`
-- `Python desktop app Windows Store submission helper`
-- `AppxManifest XML generator Python`
-
-欲了解完整的关键词排名记录、用户需求痛点分析及竞品市场定位数据，请参阅 [`MARKETING-LOG.txt`](MARKETING-LOG.txt)。
 
 ---
 

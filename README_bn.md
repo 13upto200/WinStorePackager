@@ -7,16 +7,10 @@
   <img src="https://img.shields.io/badge/Umbrella-open--bricks-orange?style=for-the-badge" alt="ছাতা সংস্থা">
   <img src="https://img.shields.io/badge/Version-3.1.0-blue?style=for-the-badge" alt="সংস্করণ">
   <img src="https://img.shields.io/badge/Python-3.9--3.13-yellow?style=for-the-badge" alt="পাইথন">
-  <img src="https://img.shields.io/badge/CI-Multi--OS%20Passing-brightgreen?style=for-the-badge&logo=githubactions" alt="CI স্ট্যাটাস">
-  <img src="https://img.shields.io/badge/Tests-185%20passed%20%7C%204%20skipped-brightgreen?style=for-the-badge" alt="পরীক্ষাসমূহ">
   <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="লাইসেন্স">
   <img src="https://img.shields.io/badge/Attribution-NOTICE-blue?style=for-the-badge" alt="স্বীকৃতি নোটিশ">
-  <img src="https://img.shields.io/badge/Verified-2026--09--26-blue?style=for-the-badge" alt="যাচাইয়ের তারিখ">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-0078D6?style=for-the-badge" alt="প্ল্যাটফর্ম">
-  <img src="https://img.shields.io/badge/Security%20SLA-48h%20SLA%20%7C%205d%20triage-blue?style=for-the-badge" alt="নিরাপত্তা SLA">
-  <img src="https://img.shields.io/badge/Privacy-100%25%20Local--First%20%7C%20Zero--Egress-purple?style=for-the-badge" alt="গোপনীয়তা">
   <img src="https://img.shields.io/badge/Security-Local--First%20%7C%20Non--Elevation-success?style=for-the-badge" alt="নিরাপত্তা">
-  <img src="https://img.shields.io/badge/Third--Party%20Audited-100%25%20Permissive-blue?style=for-the-badge" alt="তৃতীয় পক্ষের নিরীক্ষা">
   <img src="https://img.shields.io/badge/Marketing%20Log-Active-teal?style=for-the-badge" alt="বিপণন লগ">
   <img src="https://img.shields.io/badge/Code%20Style-Ruff-000000?style=for-the-badge" alt="কোড শৈলী">
   <img src="https://img.shields.io/badge/LLM--Ready-llms.txt-blueviolet?style=for-the-badge" alt="LLM রেডি">
@@ -181,7 +175,7 @@ WinStorePackager উন্নয়ন, প্যাকেজিং এবং �
 | **INV-STATE-07** | **হোস্ট-লোকাল স্টেট পৃথকীকরণ এবং অ্যাটমিক রাইট** | সেটিংস এবং আবর্তিত লগগুলি ফাইল নষ্ট হওয়া রোধ করতে অ্যাটমিক ফাইল প্রতিস্থাপনের (`os.replace`) মাধ্যমে Git চেকআউটের বাইরে `%LOCALAPPDATA%`-এ বজায় থাকে। |
 | **INV-WACK-08** | **ফেইল-ক্লোজড (Fail-Closed) WACK সার্টিফিকেশন মূল্যায়ন** | ত্রুটি বা ক্র্যাশ (`FAIL`, `FAILED`, `ERROR`, `CRASH`) সনাক্ত হলে তাৎক্ষণিক প্রত্যাখ্যান সহ Windows App Certification Kit রিপোর্টের সুনির্দিষ্ট বিশ্লেষণ। |
 | **INV-I18N-09** | **সর্বজনীন ৬টি ভাষায় GUI স্থানীয়করণ** | গতিশীল রানটাইম ভাষা পরিবর্তনের সুবিধাসহ সম্পূর্ণ Tier-2 বহুভাষিক GUI সমর্থন (DE, EN, ES, ZH, JA, RU)। |
-| **INV-SLA-10** | **নির্ভরতা দুর্বলতা সুরক্ষা তল এবং ৪৮ ঘণ্টার নিরাপত্তা SLA** | নির্ভরতার ন্যূনতম সংস্করণ বাধ্যতামূলক (Pillow>=12.3.0, keyring>=25.0.0, pytest>=9.1.1), ৪৮ ঘণ্টার প্রাথমিক নিরাপত্তা প্রতিক্রিয়া SLA এবং ৫ দিনের ট্রাইয়েজ প্রতিশ্রুতি। |
+| **INV-SLA-10** | **নির্ভরতা দুর্বলতা সুরক্ষা তল এবং ৪৮ ঘণ্টার নিরাপত্তা SLA** | নির্ভরতার ন্যূনতম সংস্করণ বাধ্যতামূলক (Pillow>=12.3.0, keyring>=25.0.0, pytest>=9.1.1), ৪৮ ঘণ্টার প্রাথমিক নিরাপত্তা প্রতিক্রিয়া SLA এবং ৫ দিনের ট্রাইয়েজ লক্ষ্য। |
 
 ---
 
@@ -301,19 +295,19 @@ WinStorePackager হল **file-bricks** এবং **open-bricks** ওপেন-�
 
 <a id="comparison-with-alternatives"></a>
 <a id="vergleich-mit-alternativen"></a>
-## বিকল্পগুলির সাথে তুলনা
+## এক নজরে বৈশিষ্ট্য
 
-| বৈশিষ্ট্য | WinStorePackager | MSIX Packaging Tool | Visual Studio | Advanced Installer |
-|---|:---:|:---:|:---:|:---:|
-| GUI | ✅ | ⚠️ | ✅ | ✅ |
-| Python কেন্দ্রিক | ✅ | ❌ | ❌ | ❌ |
-| স্বয়ংক্রিয় আইকন (সকল মাপ) | ✅ | ❌ | ⚠️ | ✅ |
-| ম্যানিফেস্ট জেনারেটর | ✅ | ❌ | ✅ | ✅ |
-| সম্পূর্ণ বিনামূল্যে / ওপেন সোর্স | ✅ | ✅ | ⚠️ | ❌ |
-| স্ক্রিনশট সহকারী | ✅ | ❌ | ❌ | ❌ |
-| Keyring নিরাপত্তা | ✅ | ❌ | ❌ | ❌ |
-| ৬টি ভাষায় স্থানীয়করণ (GUI) | ✅ | ❌ | ⚠️ | ⚠️ |
-| ক্রস-প্ল্যাটফর্ম প্রিফ্লাইট | ✅ | ❌ | ❌ | ❌ |
+| বৈশিষ্ট্য | WinStorePackager |
+|---|:---:|
+| GUI | ✅ |
+| Python কেন্দ্রিক | ✅ |
+| স্বয়ংক্রিয় আইকন (সকল মাপ) | ✅ |
+| ম্যানিফেস্ট জেনারেটর | ✅ |
+| সম্পূর্ণ বিনামূল্যে / ওপেন সোর্স | ✅ |
+| স্ক্রিনশট সহকারী | ✅ |
+| Keyring নিরাপত্তা | ✅ |
+| ৬টি ভাষায় স্থানীয়করণ (GUI) | ✅ |
+| ক্রস-প্ল্যাটফর্ম প্রিফ্লাইট | ✅ |
 
 ---
 
@@ -343,19 +337,6 @@ WinStorePackager সহজে আবিষ্কারের জন্য অপ
 2. **বাণিজ্যিক সফটওয়্যার কোম্পানি ও Python ISV:** পুনরুৎপাদনযোগ্য ও স্ক্রিপ্টযোগ্য প্যাকেজিং পাইপলাইন, স্বত্বাধিকারী কোড স্বাক্ষর সার্টিফিকেটের জন্য কঠোর OS Keyring নিরাপত্তা এবং সুরক্ষিত WACK বৈধতা প্রয়োজন।
 3. **ওপেন সোর্স রক্ষণাবেক্ষণকারী ও মাল্টি-OS দল:** মূলত Linux বা macOS-এ কাজ করেন এবং Windows মেশিনে যাওয়ার আগে CI ওয়ার্কফ্লোতে SDK-মুক্ত যাচাইকরণ চান।
 4. **গোপনীয়তা সচেতন এবং লোকাল-ফার্স্ট ডেভেলপার:** ১০০% অফলাইন প্যাকেজিং, শূন্য টেলিমেট্রি, `RunAsInvoker` প্রশাসক অধিকারহীন নিরাপত্তা এবং সংবেদনশীল তথ্যমুক্ত প্রজেক্ট প্রোফাইল চান।
-
-### High-Intent Search Phrases
-
-- `WinStorePackager Python Microsoft Store MSIX`
-- `file-bricks WinStorePackager`
-- `Python AppxManifest generator`
-- `local-first MSIX packaging tool`
-- `Microsoft Store packaging GUI for Python apps`
-- `MSIX packaging tool without Visual Studio`
-- `Python desktop app Windows Store submission helper`
-- `AppxManifest XML generator Python`
-
-সম্পূর্ণ কিওয়ার্ড র‌্যাঙ্কিং, ব্যবহারকারীর চাহিদা বিশ্লেষণ এবং প্রতিযোগিতামূলক অবস্থানের জন্য [`MARKETING-LOG.txt`](MARKETING-LOG.txt) দেখুন।
 
 ---
 

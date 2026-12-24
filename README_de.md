@@ -7,16 +7,10 @@
   <img src="https://img.shields.io/badge/Dachverband-open--bricks-orange?style=for-the-badge" alt="Dachverband">
   <img src="https://img.shields.io/badge/Version-3.1.0-blue?style=for-the-badge" alt="Version">
   <img src="https://img.shields.io/badge/Python-3.9--3.13-yellow?style=for-the-badge" alt="Python">
-  <img src="https://img.shields.io/badge/CI-Multi--OS%20Bestanden-brightgreen?style=for-the-badge&logo=githubactions" alt="CI Status">
-  <img src="https://img.shields.io/badge/Tests-185%20bestanden%20%7C%204%20%C3%BCbersprungen-brightgreen?style=for-the-badge" alt="Tests">
   <img src="https://img.shields.io/badge/Lizenz-MIT-green?style=for-the-badge" alt="Lizenz">
   <img src="https://img.shields.io/badge/Attribution-NOTICE-blue?style=for-the-badge" alt="Attribution NOTICE">
-  <img src="https://img.shields.io/badge/Gepr%C3%BCft-2026--09--26-blue?style=for-the-badge" alt="Geprüft Datum">
   <img src="https://img.shields.io/badge/Plattform-Windows%20%7C%20Linux%20%7C%20macOS-0078D6?style=for-the-badge" alt="Plattform">
-  <img src="https://img.shields.io/badge/Sicherheits--SLA-48h%20SLA%20%7C%205d%20Triage-blue?style=for-the-badge" alt="Sicherheits-SLA">
-  <img src="https://img.shields.io/badge/Datenschutz-100%25%20Local--First%20%7C%20Zero--Egress-purple?style=for-the-badge" alt="Datenschutz">
   <img src="https://img.shields.io/badge/Sicherheit-Local--First%20%7C%20Non--Elevation-success?style=for-the-badge" alt="Sicherheit">
-  <img src="https://img.shields.io/badge/Drittanbieter--Lizenzen-100%25%20Permissiv-blue?style=for-the-badge" alt="Drittanbieter-Lizenzen">
   <img src="https://img.shields.io/badge/Marketing--Log-Aktiv-teal?style=for-the-badge" alt="Marketing-Log">
   <img src="https://img.shields.io/badge/Code--Stil-Ruff-000000?style=for-the-badge" alt="Code-Stil">
   <img src="https://img.shields.io/badge/LLM--Bereit-llms.txt-blueviolet?style=for-the-badge" alt="LLM Bereit">
@@ -182,7 +176,7 @@ WinStorePackager folgt 10 verbindlichen Architektur-, Sicherheits- und Governanc
 | **INV-STATE-07** | **Host-lokale Zustandsisolation & atomare Schreibvorgänge** | Einstellungen und rotierende Logs verbleiben in `%LOCALAPPDATA%` außerhalb von Git via atomarem Dateiaustausch (`os.replace`). |
 | **INV-WACK-08** | **Fail-Closed WACK-Zertifizierungsbewertung** | Deterministisches Parsen der Windows App Certification Kit Prüfberichte mit Fail-Closed-Verhalten bei Fehlern oder Abstürzen (`FAIL`, `FAILED`, `ERROR`, `CRASH`). |
 | **INV-I18N-09** | **Universelle 6-Sprachen-Lokalisierung** | Vollständige Tier-2 Mehrsprachigkeit (DE, EN, ES, ZH, JA, RU) mit dynamischer Umschaltung und echten deutschen Umlauten. |
-| **INV-SLA-10** | **Vulnerability-Floors & 48h-Sicherheits-SLA** | Verbindliche Versionsuntergrenzen (Pillow>=12.3.0, keyring>=25.0.0, pytest>=9.1.1), 48h-Reaktionszeit bei Sicherheitsmeldungen und 5-Tage-Triage-Zusage. |
+| **INV-SLA-10** | **Vulnerability-Floors & 48h-Sicherheits-SLA** | Verbindliche Versionsuntergrenzen (Pillow>=12.3.0, keyring>=25.0.0, pytest>=9.1.1), 48h-Reaktionszeit bei Sicherheitsmeldungen und 5-Tage-Triage-Zielfrist. |
 
 ---
 
@@ -300,19 +294,19 @@ WinStorePackager ist Teil der **file-bricks** und **open-bricks** Open-Source-So
 
 <a id="comparison-with-alternatives"></a>
 <a id="vergleich-mit-alternativen"></a>
-## Vergleich mit Alternativen
+## Eigenschaften im Überblick
 
-| Funktion | WinStorePackager | MSIX Packaging Tool | Visual Studio | Advanced Installer |
-|---------|:---:|:---:|:---:|:---:|
-| GUI | ✅ | ⚠️ | ✅ | ✅ |
-| Python-Fokus | ✅ | ❌ | ❌ | ❌ |
-| Auto-Icons (alle Größen) | ✅ | ❌ | ⚠️ | ✅ |
-| Manifest-Generator | ✅ | ❌ | ✅ | ✅ |
-| Kostenlos / Open Source | ✅ | ✅ | ⚠️ | ❌ |
-| Screenshot-Assistent | ✅ | ❌ | ❌ | ❌ |
-| Keyring-Sicherheit | ✅ | ❌ | ❌ | ❌ |
-| 6-Sprachen-Lokalisierung | ✅ | ❌ | ⚠️ | ⚠️ |
-| Plattformunabhängiger Preflight | ✅ | ❌ | ❌ | ❌ |
+| Funktion | WinStorePackager |
+|---------|:---:|
+| GUI | ✅ |
+| Python-Fokus | ✅ |
+| Auto-Icons (alle Größen) | ✅ |
+| Manifest-Generator | ✅ |
+| Kostenlos / Open Source | ✅ |
+| Screenshot-Assistent | ✅ |
+| Keyring-Sicherheit | ✅ |
+| 6-Sprachen-Lokalisierung | ✅ |
+| Plattformunabhängiger Preflight | ✅ |
 
 ---
 
@@ -342,19 +336,6 @@ WinStorePackager ist für Auffindbarkeit optimiert und richtet sich an vier zent
 2. **Kommerzielle Softwarehäuser & Python-ISVs:** Benötigen reproduzierbare, skriptbare Paketierungs-Pipelines, kryptografischen OS-Keyring-Zertifikatsschutz und Fail-Closed WACK-Validierung.
 3. **Open-Source-Maintainer & Multi-OS-Teams:** Entwickeln primär unter Linux oder macOS und fordern SDK-freie Vorprüfungen in CI-Workflows vor dem Deployment auf Windows.
 4. **Datenschutz- & Local-First-Entwickler:** Verlangen 100% Offline-Paketierung, null Telemetrie, unprivilegierte `RunAsInvoker`-Ausführung und portierbare bereinigte Profile.
-
-### Suchbegriffe mit hoher Absicht
-
-- `Python Windows Store MSIX Paketierung Tool`
-- `AppxManifest Generator Python Deutsch`
-- `Microsoft Store Paketierung ohne Visual Studio`
-- `Python App im Microsoft Store veröffentlichen`
-- `MSIX Erstellung und Signierung Python GUI`
-- `file-bricks Windows Store Paketierer`
-- `Lokale Store-Zertifizierung WACK Vorprüfung`
-- `Store Kacheln und Icons automatisch generieren`
-
-Ausführliche Persona-Schmerzpunktanalysen und Keyword-Rankings sind im [`MARKETING-LOG.txt`](MARKETING-LOG.txt) hinterlegt.
 
 ---
 

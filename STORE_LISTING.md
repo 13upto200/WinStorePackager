@@ -32,7 +32,7 @@ Python-Entwickler, die ihre Desktop-Anwendungen im Microsoft Store veröffentlic
 **Support:**
 
 - GitHub Issues: https://github.com/file-bricks/WinStorePackager/issues
-- E-Mail: support@lukasgeiger.com
+- E-Mail: kontakt@lukas-geiger-ai.de
 - Datenschutz und lokale Datenhaltung: https://github.com/file-bricks/WinStorePackager/blob/master/PRIVACY_POLICY.md
 
 ### Schlüsselwörter
@@ -75,7 +75,7 @@ Python developers who want to publish their desktop applications on the Microsof
 **Support:**
 
 - GitHub Issues: https://github.com/file-bricks/WinStorePackager/issues
-- Email: support@lukasgeiger.com
+- Email: kontakt@lukas-geiger-ai.de
 - Privacy and local-data boundary: https://github.com/file-bricks/WinStorePackager/blob/master/PRIVACY_POLICY.md
 
 ### Keywords
@@ -107,7 +107,7 @@ WinStorePackager es una herramienta gráfica que facilita todo el proceso de pub
 **Soporte:**
 
 - GitHub Issues: https://github.com/file-bricks/WinStorePackager/issues
-- Correo: support@lukasgeiger.com
+- Correo: kontakt@lukas-geiger-ai.de
 - Política de privacidad: https://github.com/file-bricks/WinStorePackager/blob/master/PRIVACY_POLICY.md
 
 ### Palabras clave
@@ -139,7 +139,7 @@ WinStorePackager 是一款图形化桌面工具，旨在为 Python 开发者简�
 **支持与联系：**
 
 - GitHub Issues: https://github.com/file-bricks/WinStorePackager/issues
-- 邮箱: support@lukasgeiger.com
+- 邮箱: kontakt@lukas-geiger-ai.de
 - 隐私策略: https://github.com/file-bricks/WinStorePackager/blob/master/PRIVACY_POLICY.md
 
 ### 关键字
@@ -171,7 +171,7 @@ WinStorePackagerは、Python開発者向けにMicrosoft Store公開までの全�
 **サポート：**
 
 - GitHub Issues: https://github.com/file-bricks/WinStorePackager/issues
-- メール: support@lukasgeiger.com
+- メール: kontakt@lukas-geiger-ai.de
 - プライバシーポリシー: https://github.com/file-bricks/WinStorePackager/blob/master/PRIVACY_POLICY.md
 
 ### キーワード
@@ -203,7 +203,7 @@ WinStorePackager — это десктопное приложение с гра�
 **Поддержка:**
 
 - GitHub Issues: https://github.com/file-bricks/WinStorePackager/issues
-- Электронная почта: support@lukasgeiger.com
+- Электронная почта: kontakt@lukas-geiger-ai.de
 - Политика конфиденциальности: https://github.com/file-bricks/WinStorePackager/blob/master/PRIVACY_POLICY.md
 
 ### Ключевые слова
